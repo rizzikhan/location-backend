@@ -5,6 +5,8 @@ from pydantic import BaseModel
 import psycopg2
 import os
 
+import utils.transport
+import utils.session
 app = FastAPI()
 
 # ✅ Fix CORS
